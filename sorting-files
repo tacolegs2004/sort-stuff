@@ -1,0 +1,19 @@
+#!/usr/bin/env bash
+
+if [ ! -e "./files/a-*.txt" ]; then
+    mkdir -p ./files/a-files 
+
+    mv ./files/a-*.txt files/a-files
+
+    echo "file exists"
+fi
+
+if [ ! -e "./files/b-*.txt" ]; then
+    mkdir -p ./files/b-files 
+
+    cp -r ./files/b-*.txt ./files/b-files
+
+    rm -rf ./files/b-*.txt
+
+    echo "file exists"
+fi
