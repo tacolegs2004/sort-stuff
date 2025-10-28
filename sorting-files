@@ -11,9 +11,7 @@ fi
 if [ ! -e "./files/b-*.txt" ]; then
     mkdir -p ./files/b-files 
 
-    cp -r ./files/b-*.txt ./files/b-files
-
-    rm -rf ./files/b-*.txt
+    mv ./files/b-*.txt ./files/b-files
 
     echo "file exists"
 fi
